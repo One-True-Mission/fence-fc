@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Estimate | Fence FC | Longview &amp; East Texas</title>
+  <meta name="description" content="Request a free fence estimate from Fence FC. Call or text 903-690-2492 or send the form. Serving Longview and all of East Texas.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <meta property="og:title" content="Free Estimate | Fence FC">
+  <meta property="og:description" content="Free fence estimates across Longview and East Texas. Call or text 903-690-2492.">
+  <meta property="og:image" content="assets/og-image.jpg">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="book">
+
+  <header class="site-nav" id="siteNav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand" aria-label="Fence FC home">
+        <img src="assets/logo.png" alt="Fence FC logo">
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="index.html" data-nav="home">Home</a>
+        <a href="services.html" data-nav="services">Services</a>
+        <a href="gallery.html" data-nav="gallery">Our Work</a>
+        <a href="about.html" data-nav="about">About</a>
+        <a href="book.html" class="nav-cta" data-nav="book">Free Estimate</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero hero-inner">
+    <div class="hero-media" style="background-image:url('assets/hero-book.jpg');"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="eyebrow">Free Estimate</p>
+      <h1>Let's Get You <span class="gold">Fixed Up</span></h1>
+      <p class="hero-sub">Tell us about your project. We respond fast and every estimate is free.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container card">
+      <div class="book-grid">
+        <div class="book-form-wrap">
+          <p class="eyebrow">Request an Estimate</p>
+          <h2>Tell Us About Your Fence</h2>
+          <form id="estimateForm" action="https://formspree.io/f/YOUR_FORMSPREE_ENDPOINT_HERE" method="POST" novalidate>
+            <input type="hidden" name="_next" value="https://one-true-mission.github.io/fence-fc/thank-you.html">
+            <input type="hidden" name="_subject" value="New Free Estimate Request from FenceFC.com">
+            <div class="form-row">
+              <div class="form-field">
+                <label for="name">Name *</label>
+                <input type="text" id="name" name="name" required autocomplete="name">
+              </div>
+              <div class="form-field">
+                <label for="phone">Phone *</label>
+                <input type="tel" id="phone" name="phone" required autocomplete="tel">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email">
+              </div>
+              <div class="form-field">
+                <label for="city">City / Area *</label>
+                <input type="text" id="city" name="city" required placeholder="Longview, Hallsville, Kilgore...">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="fenceType">Type of Project</label>
+                <select id="fenceType" name="fence_type">
+                  <option value="">Select one</option>
+                  <option>New Wood Fence</option>
+                  <option>Chain Link Fence</option>
+                  <option>Wrought Iron Fence</option>
+                  <option>Vinyl Fence</option>
+                  <option>Gate / Hardware</option>
+                  <option>Repair / Restoration</option>
+                  <option>Commercial Project</option>
+                  <option>Not Sure Yet</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="timeline">Timeline</label>
+                <select id="timeline" name="timeline">
+                  <option value="">Select one</option>
+                  <option>As soon as possible</option>
+                  <option>Within a month</option>
+                  <option>1 to 3 months</option>
+                  <option>Just planning ahead</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="details">Project Details</label>
+              <textarea id="details" name="details" rows="5" placeholder="Approximate fence length, height, materials you like, anything else we should know."></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold btn-lg">Send My Request</button>
+            <p class="form-note">We typically respond the same day. Prefer to talk? Call or text 903-690-2492.</p>
+          </form>
+        </div>
+        <aside class="book-sidebar">
+          <h3>Reach Fence FC</h3>
+          <ul class="contact-list">
+            <li><span>Call or Text</span><a href="tel:9036902492">903-690-2492</a></li>
+            <li><span>Email</span><a href="mailto:fencefc25@gmail.com">fencefc25@gmail.com</a></li>
+            <li><span>Based In</span>Longview, Texas</li>
+            <li><span>Serving</span>Longview &amp; all of East Texas</li>
+          </ul>
+          <div class="sidebar-divider"></div>
+          <h3>Why Homeowners Choose Us</h3>
+          <ul class="check-list light">
+            <li>Free estimates, always</li>
+            <li>Licensed and insured</li>
+            <li>Quality guaranteed</li>
+            <li>Residential and commercial</li>
+          </ul>
+          <div class="sidebar-divider"></div>
+          <h3>Follow Along</h3>
+          <div class="sidebar-social">
+            <a href="https://www.facebook.com/fencefc" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://www.instagram.com/fencefc" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.tiktok.com/@fencefc" target="_blank" rel="noopener">TikTok</a>
+            <a href="https://www.youtube.com/@FenceFC" target="_blank" rel="noopener">YouTube</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <img src="assets/logo.png" alt="Fence FC logo" class="footer-logo">
+        <p>Quality fencing, honest pricing, built right the first time. People over profit, morals over money.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:9036902492">903-690-2492 (call or text)</a></li>
+          <li><a href="mailto:fencefc25@gmail.com">fencefc25@gmail.com</a></li>
+          <li>Longview, Texas</li>
+          <li>Serving all of East Texas</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">Custom Wood Fencing</a></li>
+          <li><a href="services.html">Chain Link &amp; Vinyl</a></li>
+          <li><a href="services.html">Wrought Iron</a></li>
+          <li><a href="services.html">Gates &amp; Repairs</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Our Work</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="book.html">Free Estimate</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Fence FC. All rights reserved.</p>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/fencefc" aria-label="Facebook" target="_blank" rel="noopener">FB</a>
+        <a href="https://www.instagram.com/fencefc" aria-label="Instagram" target="_blank" rel="noopener">IG</a>
+        <a href="https://www.tiktok.com/@fencefc" aria-label="TikTok" target="_blank" rel="noopener">TT</a>
+        <a href="https://www.youtube.com/@FenceFC" aria-label="YouTube" target="_blank" rel="noopener">YT</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
